@@ -9,6 +9,7 @@ Welcome to the yumcup wiki!
 > https://github.com/yybmion/yumcup/wiki/%EB%B0%B0%ED%8F%AC-(%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C)
 
 ### 성능측정
+> https://github.com/yybmion/yumcup/wiki/%EC%84%B1%EB%8A%A5%EC%B8%A1%EC%A0%95
 
 ### Discussion
 배포과정에서 겪은 에러나 정보 모음
