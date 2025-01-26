@@ -1,4 +1,6 @@
-Welcome to the yumcup wiki!
+Welcome to the yumcup wiki! 
+
+안녕하세요 **YUMCUP**에 들려주셔서 감사합니다.
 
 해당 페이지에서는 개발 중 겪었던 문제, 해당 문제를 통해 얻은 지식을 작성합니다.
 
